@@ -10,6 +10,8 @@
 - **物理引擎**：Jolt Physics
 - **联机方案**：局域网 ENet（Godot High-Level Multiplayer）
 - **平台**：PC
+- **Godot 本地文档**：`D:\game design\godot\godot笔记\godot-docs\`
+  - 遇到 Godot 问题优先查本地文档，再查官方在线文档
 
 ## 游戏核心概念
 
