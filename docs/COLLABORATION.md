@@ -4,13 +4,13 @@
 
 ## 文件位置约定
 
-| 内容       | 位置                                                         | 说明           |
-| -------- | ---------------------------------------------------------- | ------------ |
-| 游戏设计文档   | `E:\AI\AI_obsidian\游戏-Home\DESIGN.md`                      | Obsidian 中维护 |
-| 开发任务看板   | `E:\AI\AI_obsidian\游戏-Home\TASKS.md`                       | Obsidian 中维护 |
-| 协作工作流    | `E:\AI\AI_obsidian\游戏-Home\WORKFLOW.md`                    | 本文件          |
-| Godot 项目 | `D:\game design\godot\4.6projects\home\`                   | 代码和资源        |
-| 王库库的记忆   | `D:\game design\godot\4.6projects\home\.workbuddy\memory\` | AI 工作日志      |
+| 内容       | 位置   | 说明           |
+| -------- | ---- | ------------ |
+| 游戏设计文档   | 需要补充 | Obsidian 中维护 |
+| 开发任务看板   |      | Obsidian 中维护 |
+| 协作工作流    |      | 本文件          |
+| Godot 项目 |      | 代码和资源        |
+| 王库库的记忆   |      | AI 工作日志      |
 
 ## 会话流程
 
@@ -24,7 +24,13 @@
 
 ## 版本控制规则
 
-见 Git 协作方案。[[COLLABORATION]]
+需要补充
+
+main 是发布版本，当 dev 到某一阶段测试完之后，再发布到 main。
+
+dev 是研发的主要版本，在项目经营中，在此之下，根据需求进行分支。
+
+Git 暂时保存在本地，当有需求之后，再上传云端
 
 ## 参与者
 
