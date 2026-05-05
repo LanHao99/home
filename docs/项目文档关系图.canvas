@@ -1,212 +1,31 @@
 {
-  "nodes": [
-    {
-      "id": "project-home",
-      "type": "text",
-      "x": 350,
-      "y": -50,
-      "width": 280,
-      "height": 80,
-      "text": "# ProjectHome\n\n双人联机卡牌养成游戏\n🎯 36回合 | 60-90分钟",
-      "color": "5"
-    },
-    {
-      "id": "gdd",
-      "type": "file",
-      "x": 0,
-      "y": 150,
-      "width": 320,
-      "height": 450,
-      "file": "docs/游戏设计文档 (GDD).md"
-    },
-    {
-      "id": "tasks",
-      "type": "file",
-      "x": 370,
-      "y": 150,
-      "width": 320,
-      "height": 450,
-      "file": "docs/任务看板.md"
-    },
-    {
-      "id": "collab",
-      "type": "file",
-      "x": 740,
-      "y": 150,
-      "width": 320,
-      "height": 450,
-      "file": "docs/协作工作流.md"
-    },
-    {
-      "id": "research-group",
-      "type": "group",
-      "x": 370,
-      "y": 650,
-      "width": 690,
-      "height": 280,
-      "label": "📊 调研报告（参考资料）",
-      "color": "3"
-    },
-    {
-      "id": "market",
-      "type": "text",
-      "x": 390,
-      "y": 700,
-      "width": 200,
-      "height": 100,
-      "text": "## 市场调研\n\n- 12款游戏横向对比\n- 销量数据\n- 趋势分析"
-    },
-    {
-      "id": "feedback",
-      "type": "text",
-      "x": 610,
-      "y": 700,
-      "width": 200,
-      "height": 100,
-      "text": "## 玩家反馈\n\n- 7大痛点\n- 8大机会点\n- 联机价值"
-    },
-    {
-      "id": "tinyus",
-      "type": "text",
-      "x": 830,
-      "y": 700,
-      "width": 200,
-      "height": 100,
-      "text": "## 竞品参考\n\n- 《小小我们》完整GDD\n- 框架参考\n- 非玩法照搬"
-    },
-    {
-      "id": "core-loop",
-      "type": "text",
-      "x": 30,
-      "y": 680,
-      "width": 280,
-      "height": 220,
-      "text": "# 🔄 核心循环\n\n```\n抽牌 → 拖放 → 结算\n   ↑              ↓\n   ←  回合结束  ←\n```\n\n- 职业牌3张/回合\n- 孩子牌2张/回合\n- 月末三选一奖励",
-      "color": "4"
-    },
-    {
-      "id": "growth",
-      "type": "text",
-      "x": 30,
-      "y": 920,
-      "width": 280,
-      "height": 180,
-      "text": "# 📈 成长阶段\n\n**3阶段 × 4月 × 3周 = 36回合**\n\n幼儿期 → 少年期 → 青年期\n\n提前毕业机制：属性达标可跳过"
-    },
-    {
-      "id": "card-system",
-      "type": "text",
-      "x": -280,
-      "y": 150,
-      "width": 250,
-      "height": 380,
-      "text": "# 🃏 卡牌系统\n\n## 卡牌属性\n- 时间占用\n- 加成类型\n- 生效对象\n- 压力成本\n- 活性\n\n## 流派机制\n- 消耗流\n- 虚无流\n- 战吼流\n- 亡语流\n- Combo流",
-      "color": "6"
-    },
-    {
-      "id": "attributes",
-      "type": "text",
-      "x": -280,
-      "y": 550,
-      "width": 250,
-      "height": 280,
-      "text": "# 📊 属性系统\n\n## 五维属性\n- ❤️ 健康\n- 😰 压力\n- 🧠 智力\n- 👥 社交\n- ✨ 创造力\n\n## 平衡机制\n阶段结算时：\n属性 → 卡牌/伙伴转化"
-    },
-    {
-      "id": "milestones",
-      "type": "text",
-      "x": -280,
-      "y": 850,
-      "width": 250,
-      "height": 250,
-      "text": "# 🎯 里程碑\n\n**M0** 基础框架\n**M1** 联机跑通\n**M2** 卡牌系统\n**M3** 内容测试\n**M4** 打磨上线"
-    },
-    {
-      "id": "art-style",
-      "type": "text",
-      "x": 30,
-      "y": 1120,
-      "width": 280,
-      "height": 120,
-      "text": "# 🎨 美术风格\n\nLow Poly + 手绘贴图\n动森风 + 劣质游戏喜感\n参考：《朋友收集》"
-    }
-  ],
-  "edges": [
-    {
-      "id": "e1",
-      "fromNode": "project-home",
-      "toNode": "gdd",
-      "toEnd": "arrow",
-      "label": "核心文档"
-    },
-    {
-      "id": "e2",
-      "fromNode": "project-home",
-      "toNode": "tasks",
-      "toEnd": "arrow",
-      "label": "任务追踪"
-    },
-    {
-      "id": "e3",
-      "fromNode": "project-home",
-      "toNode": "collab",
-      "toEnd": "arrow",
-      "label": "协作规范"
-    },
-    {
-      "id": "e4",
-      "fromNode": "research-group",
-      "toNode": "gdd",
-      "toEnd": "arrow",
-      "label": "参考"
-    },
-    {
-      "id": "e5",
-      "fromNode": "research-group",
-      "toNode": "tinyus",
-      "toEnd": "none"
-    },
-    {
-      "id": "e6",
-      "fromNode": "gdd",
-      "toNode": "core-loop",
-      "toEnd": "arrow",
-      "label": "定义"
-    },
-    {
-      "id": "e7",
-      "fromNode": "gdd",
-      "toNode": "card-system",
-      "toEnd": "arrow",
-      "label": "定义"
-    },
-    {
-      "id": "e8",
-      "fromNode": "gdd",
-      "toNode": "attributes",
-      "toEnd": "arrow",
-      "label": "定义"
-    },
-    {
-      "id": "e9",
-      "fromNode": "tasks",
-      "toNode": "milestones",
-      "toEnd": "arrow",
-      "label": "分解"
-    },
-    {
-      "id": "e10",
-      "fromNode": "core-loop",
-      "toNode": "growth",
-      "toEnd": "arrow",
-      "label": "包含"
-    },
-    {
-      "id": "e11",
-      "fromNode": "growth",
-      "toNode": "art-style",
-      "toEnd": "arrow",
-      "label": "影响"
-    }
-  ]
+	"nodes":[
+		{"id":"research-group","type":"group","x":370,"y":650,"width":690,"height":280,"color":"3","label":"📊 调研报告（参考资料）"},
+		{"id":"project-home","type":"text","text":"# ProjectHome\n\n双人联机卡牌养成游戏\n🎯 36回合 | 60-90分钟","x":350,"y":-50,"width":280,"height":80,"color":"5"},
+		{"id":"gdd","type":"file","file":"游戏-Home/DESIGN.md","x":0,"y":150,"width":320,"height":450},
+		{"id":"tasks","type":"file","file":"游戏-Home/TASKS.md","x":370,"y":150,"width":320,"height":450},
+		{"id":"collab","type":"file","file":"游戏-Home/COLLABORATION.md","x":740,"y":150,"width":320,"height":450},
+		{"id":"market","type":"text","text":"## 市场调研\n\n- 12款游戏横向对比\n- 销量数据\n- 趋势分析","x":390,"y":700,"width":200,"height":100},
+		{"id":"feedback","type":"text","text":"## 玩家反馈\n\n- 7大痛点\n- 8大机会点\n- 联机价值","x":610,"y":700,"width":200,"height":100},
+		{"id":"tinyus","type":"text","text":"## 竞品参考\n\n- 《小小我们》完整GDD\n- 框架参考\n- 非玩法照搬","x":830,"y":700,"width":200,"height":100},
+		{"id":"core-loop","type":"text","text":"# 🔄 核心循环\n\n```\n抽牌 → 拖放 → 结算\n   ↑              ↓\n   ←  回合结束  ←\n```\n\n- 职业牌3张/回合\n- 孩子牌2张/回合\n- 月末三选一奖励","x":30,"y":680,"width":280,"height":220,"color":"4"},
+		{"id":"card-system","type":"text","text":"# 🃏 卡牌系统\n\n## 卡牌属性\n- 时间占用\n- 加成类型\n- 生效对象\n- 压力成本\n- 活性\n\n## 流派机制\n- 消耗流\n- 虚无流\n- 战吼流\n- 亡语流\n- Combo流","x":-280,"y":150,"width":250,"height":380,"color":"6"},
+		{"id":"growth","type":"text","text":"# 📈 成长阶段\n\n**3阶段 × 4月 × 3周 = 36回合**\n\n幼儿期 → 少年期 → 青年期\n\n提前毕业机制：属性达标可跳过","x":30,"y":920,"width":280,"height":180},
+		{"id":"attributes","type":"text","text":"# 📊 属性系统\n\n## 五维属性\n- ❤️ 健康\n- 😰 压力\n- 🧠 智力\n- 👥 社交\n- ✨ 创造力\n\n## 平衡机制\n阶段结算时：\n属性 → 卡牌/伙伴转化","x":-280,"y":550,"width":250,"height":280},
+		{"id":"milestones","type":"text","text":"# 🎯 里程碑\n\n**M0** 基础框架\n**M1** 联机跑通\n**M2** 卡牌系统\n**M3** 内容测试\n**M4** 打磨上线","x":-280,"y":850,"width":250,"height":250},
+		{"id":"art-style","type":"text","text":"# 🎨 美术风格\n\nLow Poly + 手绘贴图\n动森风 + 劣质游戏喜感\n参考：《朋友收集》","x":30,"y":1120,"width":280,"height":120}
+	],
+	"edges":[
+		{"id":"e1","fromNode":"project-home","fromSide":"bottom","toNode":"gdd","toSide":"right","label":"核心文档"},
+		{"id":"e2","fromNode":"project-home","fromSide":"bottom","toNode":"tasks","toSide":"top","label":"任务追踪"},
+		{"id":"e3","fromNode":"project-home","fromSide":"bottom","toNode":"collab","toSide":"left","label":"协作规范"},
+		{"id":"e4","fromNode":"research-group","fromSide":"top","toNode":"gdd","toSide":"right","label":"参考"},
+		{"id":"e5","fromNode":"research-group","fromSide":"right","toNode":"tinyus","toSide":"left","toEnd":"none"},
+		{"id":"e6","fromNode":"gdd","fromSide":"bottom","toNode":"core-loop","toSide":"top","label":"定义"},
+		{"id":"e7","fromNode":"gdd","fromSide":"left","toNode":"card-system","toSide":"right","label":"定义"},
+		{"id":"e8","fromNode":"gdd","fromSide":"left","toNode":"attributes","toSide":"right","label":"定义"},
+		{"id":"e9","fromNode":"tasks","fromSide":"left","toNode":"milestones","toSide":"right","label":"分解"},
+		{"id":"e10","fromNode":"core-loop","fromSide":"bottom","toNode":"growth","toSide":"top","label":"包含"},
+		{"id":"e11","fromNode":"growth","fromSide":"bottom","toNode":"art-style","toSide":"top","label":"影响"}
+	]
 }
